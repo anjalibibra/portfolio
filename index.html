@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anjali Bibra — Portfolio</title>
+  <meta name="description" content="Anjali Bibra — Software developer specializing in building smart, fast, and reliable applications using Python, AI, and modern web technologies." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a class="nav-logo" href="#hero">Anjali<span class="logo-dot">.</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#achievements" class="nav-link">Achievements</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#contact" class="nav-link nav-cta">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <main id="main">
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="hero">
+      <div class="hero-container">
+        <div class="hero-badge">👋 Open to Opportunities</div>
+        <h1 class="hero-name">Anjali Bibra</h1>
+        <p class="hero-tagline">I build <span class="highlight-purple">intelligent software</span> that works fast, scales well, and solves real problems.</p>
+        <p class="hero-sub">
+          MCA student at VIT Chennai with a passion for turning complex ideas into software that actually works — exploring everything from intelligent AI systems to scalable apps and everything in between.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">See My Work</a>
+          <a href="assets/Anjali_Bibra_Resume.pdf" class="btn btn-outline" download>Download Resume</a>
+        </div>
+        <div class="hero-socials">
+          <a href="https://github.com/anjalibibra" target="_blank" rel="noopener" class="social-link" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+            GitHub
+          </a>
+          <a href="https://linkedin.com/in/anjali-bibra" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            LinkedIn
+          </a>
+          <a href="mailto:njbibra11@gmail.com" class="social-link" aria-label="Email">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></svg>
+            Email
+          </a>
+        </div>
+      </div>
+      <div class="hero-graphic" aria-hidden="true">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="floating-card card-1">
+          <span class="card-icon">🤖</span>
+          <span>AI & Machine Learning</span>
+        </div>
+        <div class="floating-card card-2">
+          <span class="card-icon">⚡</span>
+          <span>Fast APIs</span>
+        </div>
+        <div class="floating-card card-3">
+          <span class="card-icon">🏆</span>
+          <span>1st Place @ VIT</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-label">Who I Am</div>
+        <h2 class="section-title">About Me</h2>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              I'm <strong>Anjali Bibra</strong>, a Master of Computer Applications student at VIT Chennai with a genuine love for building things that work — and work well.
+            </p>
+            <p>
+              My sweet spot is where <strong>AI meets backend engineering</strong>. I build the behind-the-scenes systems that make apps intelligent: things like smart document search, automated analysis pipelines, and APIs that can handle heavy loads without breaking a sweat.
+            </p>
+            <p>
+              When I'm not writing code, you'll find me debugging something that shouldn't be broken (it always is), or competing in tech events.
+            </p>
+          </div>
+          <div class="about-cards">
+            <div class="info-card">
+              <div class="info-icon">📍</div>
+              <div>
+                <div class="info-label">Based in</div>
+                <div class="info-value">Chandigarh, India</div>
+              </div>
+            </div>
+            <div class="info-card">
+              <div class="info-icon">🎓</div>
+              <div>
+                <div class="info-label">Currently studying</div>
+                <div class="info-value">MCA at VIT Chennai</div>
+              </div>
+            </div>
+            <div class="info-card">
+              <div class="info-icon">💡</div>
+              <div>
+                <div class="info-label">Focused on</div>
+                <div class="info-value">AI Systems & Backend Development</div>
+              </div>
+            </div>
+            <div class="info-card">
+              <div class="info-icon">📬</div>
+              <div>
+                <div class="info-label">Looking for</div>
+                <div class="info-value">Internships & Full-time Roles</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-label">What I Know</div>
+        <h2 class="section-title">Skills & Technologies</h2>
+        <p class="section-sub">A snapshot of the tools and technologies I work with regularly.</p>
+
+        <div class="skills-grid">
+
+          <div class="skill-group">
+            <div class="skill-group-header">
+              <span class="skill-icon">💻</span>
+              <h3>Programming Languages</h3>
+            </div>
+            <div class="pill-row">
+              <span class="pill pill-purple">Python</span>
+              <span class="pill pill-blue">Java</span>
+              <span class="pill pill-yellow">JavaScript</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <div class="skill-group-header">
+              <span class="skill-icon">⚙️</span>
+              <h3>Backend Development</h3>
+            </div>
+            <div class="pill-row">
+              <span class="pill pill-green">FastAPI</span>
+              <span class="pill pill-green">Spring Boot</span>
+              <span class="pill pill-green">Node.js</span>
+              <span class="pill pill-green">REST APIs</span>
+              <span class="pill pill-green">asyncio</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <div class="skill-group-header">
+              <span class="skill-icon">🤖</span>
+              <h3>AI & Machine Learning</h3>
+            </div>
+            <div class="pill-row">
+              <span class="pill pill-pink">PyTorch</span>
+              <span class="pill pill-pink">TensorFlow</span>
+              <span class="pill pill-pink">Scikit-learn</span>
+              <span class="pill pill-pink">LangChain</span>
+              <span class="pill pill-pink">FAISS</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <div class="skill-group-header">
+              <span class="skill-icon">🎨</span>
+              <h3>Frontend</h3>
+            </div>
+            <div class="pill-row">
+              <span class="pill pill-orange">React.js</span>
+              <span class="pill pill-orange">HTML</span>
+              <span class="pill pill-orange">CSS</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <div class="skill-group-header">
+              <span class="skill-icon">🗄️</span>
+              <h3>Databases</h3>
+            </div>
+            <div class="pill-row">
+              <span class="pill pill-teal">MySQL</span>
+              <span class="pill pill-teal">MongoDB</span>
+              <span class="pill pill-teal">Redis</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <div class="skill-group-header">
+              <span class="skill-icon">☁️</span>
+              <h3>Tools & Cloud</h3>
+            </div>
+            <div class="pill-row">
+              <span class="pill pill-slate">Git</span>
+              <span class="pill pill-slate">Docker</span>
+              <span class="pill pill-slate">Kubernetes</span>
+              <span class="pill pill-slate">AWS</span>
+              <span class="pill pill-slate">GitHub</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <div class="skill-group-header">
+              <span class="skill-icon">🧠</span>
+              <h3>Core Computer Science</h3>
+            </div>
+            <div class="pill-row">
+              <span class="pill pill-indigo">Data Structures</span>
+              <span class="pill pill-indigo">Algorithms</span>
+              <span class="pill pill-indigo">OOP</span>
+              <span class="pill pill-indigo">DBMS</span>
+              <span class="pill pill-indigo">Computer Networks</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <div class="skill-group-header">
+              <span class="skill-icon">🔍</span>
+              <h3>AI Search & Retrieval</h3>
+            </div>
+            <div class="pill-row">
+              <span class="pill pill-rose">Vector Indexing</span>
+              <span class="pill pill-rose">Sentence Transformers</span>
+              <span class="pill pill-rose">Embedding Search</span>
+              <span class="pill pill-rose">RAG Pipelines</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-label">What I've Built</div>
+        <h2 class="section-title">Projects</h2>
+        <p class="section-sub">A selection of projects I've designed, built, and shipped.</p>
+
+        <div class="projects-grid">
+
+          <!-- Project 1 -->
+          <article class="project-card reveal" id="proj-doc-intelligence">
+            <div class="project-top">
+              <div class="project-num">01</div>
+              <div class="project-status status-done">Completed</div>
+            </div>
+            <h3 class="project-title">AI Document Intelligence</h3>
+            <p class="project-desc">
+              Upload any document and ask it questions — the system reads, understands, and gives you precise answers instantly. Built with a full AI pipeline that chunks and indexes documents, then uses a large language model to extract and summarize information. Repeat searches are 40% faster thanks to smart caching.
+            </p>
+            <div class="pill-row">
+              <span class="pill pill-sm pill-purple">Python</span>
+              <span class="pill pill-sm pill-green">FastAPI</span>
+              <span class="pill pill-sm pill-pink">LangChain</span>
+              <span class="pill pill-sm pill-pink">FAISS</span>
+              <span class="pill pill-sm pill-teal">Redis</span>
+              <span class="pill pill-sm pill-slate">Groq API</span>
+            </div>
+            <a href="https://github.com/anjalibibra" target="_blank" rel="noopener" class="project-link">
+              View on GitHub
+              <svg viewBox="0 0 20 20" width="16" height="16" fill="currentColor"><path fill-rule="evenodd" d="M5.22 14.78a.75.75 0 0 0 1.06 0l7.22-7.22v5.69a.75.75 0 0 0 1.5 0v-7.5a.75.75 0 0 0-.75-.75h-7.5a.75.75 0 0 0 0 1.5h5.69l-7.22 7.22a.75.75 0 0 0 0 1.06z" clip-rule="evenodd"/></svg>
+            </a>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card reveal" id="proj-codeforge">
+            <div class="project-top">
+              <div class="project-num">02</div>
+              <div class="project-status status-done">Completed</div>
+            </div>
+            <h3 class="project-title">CodeForge — Online Code Compiler</h3>
+            <p class="project-desc">
+              Write and run code in your browser, in multiple programming languages — safely. Each program runs inside its own isolated environment (Docker container) so it can't affect anything else. Users can log in, save their code snippets, and come back to them later.
+            </p>
+            <div class="pill-row">
+              <span class="pill pill-sm pill-blue">Java</span>
+              <span class="pill pill-sm pill-green">Spring Boot</span>
+              <span class="pill pill-sm pill-orange">React</span>
+              <span class="pill pill-sm pill-teal">MySQL</span>
+              <span class="pill pill-sm pill-slate">Docker</span>
+              <span class="pill pill-sm pill-indigo">JWT Auth</span>
+            </div>
+            <a href="https://github.com/anjalibibra" target="_blank" rel="noopener" class="project-link">
+              View on GitHub
+              <svg viewBox="0 0 20 20" width="16" height="16" fill="currentColor"><path fill-rule="evenodd" d="M5.22 14.78a.75.75 0 0 0 1.06 0l7.22-7.22v5.69a.75.75 0 0 0 1.5 0v-7.5a.75.75 0 0 0-.75-.75h-7.5a.75.75 0 0 0 0 1.5h5.69l-7.22 7.22a.75.75 0 0 0 0 1.06z" clip-rule="evenodd"/></svg>
+            </a>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card reveal" id="proj-virtual-piano">
+            <div class="project-top">
+              <div class="project-num">03</div>
+              <div class="project-status status-done">Completed</div>
+            </div>
+            <h3 class="project-title">AI Virtual Piano</h3>
+            <p class="project-desc">
+              Play a piano without touching anything — just move your hands in front of a camera. The app uses computer vision to track your hand movements in real time and converts them into music instantly. No instrument required.
+            </p>
+            <div class="pill-row">
+              <span class="pill pill-sm pill-purple">Python</span>
+              <span class="pill pill-sm pill-pink">OpenCV</span>
+              <span class="pill pill-sm pill-pink">MediaPipe</span>
+              <span class="pill pill-sm pill-green">Pygame</span>
+            </div>
+            <a href="https://github.com/anjalibibra" target="_blank" rel="noopener" class="project-link">
+              View on GitHub
+              <svg viewBox="0 0 20 20" width="16" height="16" fill="currentColor"><path fill-rule="evenodd" d="M5.22 14.78a.75.75 0 0 0 1.06 0l7.22-7.22v5.69a.75.75 0 0 0 1.5 0v-7.5a.75.75 0 0 0-.75-.75h-7.5a.75.75 0 0 0 0 1.5h5.69l-7.22 7.22a.75.75 0 0 0 0 1.06z" clip-rule="evenodd"/></svg>
+            </a>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card reveal" id="proj-lost-found">
+            <div class="project-top">
+              <div class="project-num">04</div>
+              <div class="project-status status-done">Completed</div>
+            </div>
+            <h3 class="project-title">Lost &amp; Found Platform</h3>
+            <p class="project-desc">
+              A web platform where people can report lost items and search for found ones. The system matches reports automatically and provides an easy interface for both submitting and searching. Built as a full-stack application with a clean, responsive interface.
+            </p>
+            <div class="pill-row">
+              <span class="pill pill-sm pill-yellow">JavaScript</span>
+              <span class="pill pill-sm pill-green">Node.js</span>
+              <span class="pill pill-sm pill-teal">MongoDB</span>
+              <span class="pill pill-sm pill-green">REST APIs</span>
+            </div>
+            <a href="https://github.com/anjalibibra" target="_blank" rel="noopener" class="project-link">
+              View on GitHub
+              <svg viewBox="0 0 20 20" width="16" height="16" fill="currentColor"><path fill-rule="evenodd" d="M5.22 14.78a.75.75 0 0 0 1.06 0l7.22-7.22v5.69a.75.75 0 0 0 1.5 0v-7.5a.75.75 0 0 0-.75-.75h-7.5a.75.75 0 0 0 0 1.5h5.69l-7.22 7.22a.75.75 0 0 0 0 1.06z" clip-rule="evenodd"/></svg>
+            </a>
+          </article>
+
+          <!-- Project 5 -->
+          <article class="project-card reveal" id="proj-typing">
+            <div class="project-top">
+              <div class="project-num">05</div>
+              <div class="project-status status-done">Completed</div>
+            </div>
+            <h3 class="project-title">Typing Speed Analysis System</h3>
+            <p class="project-desc">
+              A desktop app that tracks your typing sessions over time and uses AI to spot patterns in your performance — when you slow down, where you make mistakes, and how you improve. Gives personalised insights based on your own typing history.
+            </p>
+            <div class="pill-row">
+              <span class="pill pill-sm pill-blue">Java</span>
+              <span class="pill pill-sm pill-blue">JavaFX</span>
+              <span class="pill pill-sm pill-teal">MySQL</span>
+              <span class="pill pill-sm pill-pink">LSTM</span>
+              <span class="pill pill-sm pill-pink">GRU</span>
+            </div>
+            <a href="https://github.com/anjalibibra" target="_blank" rel="noopener" class="project-link">
+              View on GitHub
+              <svg viewBox="0 0 20 20" width="16" height="16" fill="currentColor"><path fill-rule="evenodd" d="M5.22 14.78a.75.75 0 0 0 1.06 0l7.22-7.22v5.69a.75.75 0 0 0 1.5 0v-7.5a.75.75 0 0 0-.75-.75h-7.5a.75.75 0 0 0 0 1.5h5.69l-7.22 7.22a.75.75 0 0 0 0 1.06z" clip-rule="evenodd"/></svg>
+            </a>
+          </article>
+
+          <!-- Project 6 — In Progress -->
+          <article class="project-card project-card-wip reveal" id="proj-trainer">
+            <div class="project-top">
+              <div class="project-num">06</div>
+              <div class="project-status status-wip">🔧 In Progress</div>
+            </div>
+            <h3 class="project-title">AI Personal Trainer</h3>
+            <p class="project-desc">
+              A fitness assistant that watches you exercise through your camera, counts your reps automatically, checks your posture in real time, and warns you if you're lifting unsafely — before you get hurt. No gym equipment needed.
+            </p>
+            <div class="pill-row">
+              <span class="pill pill-sm pill-purple">Python</span>
+              <span class="pill pill-sm pill-pink">OpenCV</span>
+              <span class="pill pill-sm pill-pink">ML Models</span>
+            </div>
+            <a href="https://github.com/anjalibibra" target="_blank" rel="noopener" class="project-link">
+              View on GitHub
+              <svg viewBox="0 0 20 20" width="16" height="16" fill="currentColor"><path fill-rule="evenodd" d="M5.22 14.78a.75.75 0 0 0 1.06 0l7.22-7.22v5.69a.75.75 0 0 0 1.5 0v-7.5a.75.75 0 0 0-.75-.75h-7.5a.75.75 0 0 0 0 1.5h5.69l-7.22 7.22a.75.75 0 0 0 0 1.06z" clip-rule="evenodd"/></svg>
+            </a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ACHIEVEMENTS ===== -->
+    <section class="section section-alt" id="achievements">
+      <div class="container">
+        <div class="section-label">Recognition</div>
+        <h2 class="section-title">Achievements</h2>
+
+        <div class="achievements-list">
+          <div class="achievement-card reveal" id="achieve-qod">
+            <div class="achieve-badge">🥇</div>
+            <div class="achieve-body">
+              <div class="achieve-date">March 2026</div>
+              <h3 class="achieve-title">1st Place — Query of Death</h3>
+              <p class="achieve-org">Tesseract Tech Fest · VIT Chennai</p>
+              <p class="achieve-desc">
+                Won first place in an intense 8.5-hour debugging competition spanning three rounds. Tackled complex algorithmic problems under time pressure using Python and data structures, outperforming all competing teams.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== EDUCATION ===== -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-label">Academic Background</div>
+        <h2 class="section-title">Education</h2>
+
+        <div class="edu-timeline">
+
+          <div class="edu-card reveal" id="edu-vit">
+            <div class="edu-period">
+              <span class="edu-year">2025 – Present</span>
+              <span class="edu-current-badge">Current</span>
+            </div>
+            <div class="edu-content">
+              <h3 class="edu-degree">Master of Computer Applications (MCA)</h3>
+              <p class="edu-institution">Vellore Institute of Technology, Chennai</p>
+              <div class="edu-gpa">
+                <span class="gpa-label">CGPA</span>
+                <span class="gpa-value">8.42 / 10</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="edu-card reveal" id="edu-pggc">
+            <div class="edu-period">
+              <span class="edu-year">2022 – 2025</span>
+            </div>
+            <div class="edu-content">
+              <h3 class="edu-degree">Bachelor of Computer Applications (BCA)</h3>
+              <p class="edu-institution">Post Graduate Government College, Chandigarh</p>
+              <div class="edu-gpa">
+                <span class="gpa-label">CGPA</span>
+                <span class="gpa-value">7.30 / 10</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="section-label">Say Hello</div>
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="section-sub">Open to backend and AI engineering roles, internships, and interesting collaborations. I'd love to hear from you!</p>
+
+        <div class="contact-grid">
+          <a href="mailto:njbibra11@gmail.com" class="contact-card" id="contact-email">
+            <div class="contact-icon">✉️</div>
+            <div class="contact-label">Email</div>
+            <div class="contact-value">njbibra11@gmail.com</div>
+          </a>
+          <a href="tel:+918847524843" class="contact-card" id="contact-phone">
+            <div class="contact-icon">📞</div>
+            <div class="contact-label">Phone</div>
+            <div class="contact-value">+91 88475 24843</div>
+          </a>
+          <a href="https://github.com/anjalibibra" target="_blank" rel="noopener" class="contact-card" id="contact-github">
+            <div class="contact-icon">🐱</div>
+            <div class="contact-label">GitHub</div>
+            <div class="contact-value">@anjalibibra</div>
+          </a>
+          <a href="https://linkedin.com/in/anjali-bibra" target="_blank" rel="noopener" class="contact-card" id="contact-linkedin">
+            <div class="contact-icon">💼</div>
+            <div class="contact-label">LinkedIn</div>
+            <div class="contact-value">anjali-bibra</div>
+          </a>
+        </div>
+
+        <div class="contact-cta">
+          <a href="mailto:njbibra11@gmail.com" class="btn btn-primary btn-lg" id="btn-email-cta">Send Me an Email</a>
+          <a href="assets/Anjali_Bibra_Resume.pdf" class="btn btn-outline btn-lg" download id="btn-resume-cta">Download Resume</a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>Designed & built by <strong>Anjali Bibra</strong> · <span id="year"></span></p>
+      </div>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
